@@ -1,0 +1,24 @@
+{"question": "What is the CVSS score of CVE-2021-44228?", "expected_id": "CVE-2021-44228", "expected_cvss_score": 10.0, "expected_severity": "CRITICAL"}
+{"question": "What is CVE-2021-44228 and what package does it affect?", "expected_id": "CVE-2021-44228", "expected_cvss_score": 10.0, "expected_severity": "CRITICAL"}
+{"question": "What is the CVSS score of CVE-2021-45046?", "expected_id": "CVE-2021-45046", "expected_cvss_score": 9.0, "expected_severity": "CRITICAL"}
+{"question": "What is CVE-2021-45046 and what package does it affect?", "expected_id": "CVE-2021-45046", "expected_cvss_score": 9.0, "expected_severity": "CRITICAL"}
+{"question": "What is the CVSS score of CVE-2014-0160?", "expected_id": "CVE-2014-0160", "expected_cvss_score": 7.5, "expected_severity": "HIGH"}
+{"question": "What is CVE-2014-0160 and what package does it affect?", "expected_id": "CVE-2014-0160", "expected_cvss_score": 7.5, "expected_severity": "HIGH"}
+{"question": "What is the CVSS score of CVE-2017-5638?", "expected_id": "CVE-2017-5638", "expected_cvss_score": 9.8, "expected_severity": "CRITICAL"}
+{"question": "What is CVE-2017-5638 and what package does it affect?", "expected_id": "CVE-2017-5638", "expected_cvss_score": 9.8, "expected_severity": "CRITICAL"}
+{"question": "What is the CVSS score of CVE-2022-22965?", "expected_id": "CVE-2022-22965", "expected_cvss_score": 9.8, "expected_severity": "CRITICAL"}
+{"question": "What is CVE-2022-22965 and what package does it affect?", "expected_id": "CVE-2022-22965", "expected_cvss_score": 9.8, "expected_severity": "CRITICAL"}
+{"question": "What is the CVSS score of CVE-2018-1002105?", "expected_id": "CVE-2018-1002105", "expected_cvss_score": 9.8, "expected_severity": "CRITICAL"}
+{"question": "What is CVE-2018-1002105 and what package does it affect?", "expected_id": "CVE-2018-1002105", "expected_cvss_score": 9.8, "expected_severity": "CRITICAL"}
+{"question": "What is the CVSS score of CVE-2019-11043?", "expected_id": "CVE-2019-11043", "expected_cvss_score": 8.7, "expected_severity": "HIGH"}
+{"question": "What is CVE-2019-11043 and what package does it affect?", "expected_id": "CVE-2019-11043", "expected_cvss_score": 8.7, "expected_severity": "HIGH"}
+{"question": "What is the CVSS score of CVE-2019-5736?", "expected_id": "CVE-2019-5736", "expected_cvss_score": 8.6, "expected_severity": "HIGH"}
+{"question": "What is CVE-2019-5736 and what package does it affect?", "expected_id": "CVE-2019-5736", "expected_cvss_score": 8.6, "expected_severity": "HIGH"}
+{"question": "What is the CVSS score of CVE-2017-1000353?", "expected_id": "CVE-2017-1000353", "expected_cvss_score": 9.8, "expected_severity": "CRITICAL"}
+{"question": "What is CVE-2017-1000353 and what package does it affect?", "expected_id": "CVE-2017-1000353", "expected_cvss_score": 9.8, "expected_severity": "CRITICAL"}
+{"question": "What is the CVSS score of CVE-2015-1427?", "expected_id": "CVE-2015-1427", "expected_cvss_score": 9.8, "expected_severity": "CRITICAL"}
+{"question": "What is CVE-2015-1427 and what package does it affect?", "expected_id": "CVE-2015-1427", "expected_cvss_score": 9.8, "expected_severity": "CRITICAL"}
+{"question": "What is the CVSS score of CVE-2022-0543?", "expected_id": "CVE-2022-0543", "expected_cvss_score": 10.0, "expected_severity": "CRITICAL"}
+{"question": "What is CVE-2022-0543 and what package does it affect?", "expected_id": "CVE-2022-0543", "expected_cvss_score": 10.0, "expected_severity": "CRITICAL"}
+{"question": "What is the CVSS score of CVE-2019-9193?", "expected_id": "CVE-2019-9193", "expected_cvss_score": 7.2, "expected_severity": "HIGH"}
+{"question": "What is CVE-2019-9193 and what package does it affect?", "expected_id": "CVE-2019-9193", "expected_cvss_score": 7.2, "expected_severity": "HIGH"}
