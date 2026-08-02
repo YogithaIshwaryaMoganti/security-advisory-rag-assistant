@@ -1,5 +1,8 @@
 # Security Advisory RAG Assistant
 
+[![CI](https://github.com/YogithaIshwaryaMoganti/security-advisory-rag-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/YogithaIshwaryaMoganti/security-advisory-rag-assistant/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Ask natural-language questions about real vulnerabilities — *"what's the CVSS score
 of CVE-2021-44228?"*, *"what critical kubernetes vulnerabilities exist?"* — and get a
 grounded, cited answer instead of manually cross-referencing NVD and GitHub Security
